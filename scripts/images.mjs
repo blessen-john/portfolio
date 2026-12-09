@@ -15,7 +15,7 @@ const og = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
   <g font-family="Didot, 'Bodoni 72', Georgia, serif" font-size="96" fill="#ece2cf">
     <text x="80" y="210">BLESSEN</text><text x="80" y="310">THOMAS</text><text x="80" y="410">JOHN</text>
   </g>
-  <text x="80" y="490" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#a69d8b">Digital Marketing Manager, Dubai</text>
+  <text x="80" y="490" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#a69d8b">Head of MarTech and Operations, Dubai</text>
 </svg>`;
 await sharp(Buffer.from(og)).composite([{ input: face, left: 700, top: 70 }]).png().toFile('public/og.png');
 console.log('images written to public/');
